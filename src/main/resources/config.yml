@@ -1,0 +1,14 @@
+enabled: true
+apply:
+  mode: BEDWARS_ONLY
+  world-whitelist: []
+  world-blacklist: []
+twist:
+  choose: RANDOM
+  announce: true
+  random-pool:
+    - SPEED
+    - JUMP
+    - NO_REGEN
+    - DOUBLE_DAMAGE
+    - LOW_GRAVITY

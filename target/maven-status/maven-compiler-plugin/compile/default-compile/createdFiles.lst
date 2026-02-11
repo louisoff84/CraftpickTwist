@@ -1,0 +1,16 @@
+fr\craftpick\twist\bedwars\BedWarsHook.class
+fr\craftpick\twist\core\Twist.class
+fr\craftpick\twist\core\twists\SpeedTwist.class
+fr\craftpick\twist\CraftpickTwistPlugin.class
+fr\craftpick\twist\core\ApplyMode.class
+fr\craftpick\twist\commands\TwistCommand.class
+fr\craftpick\twist\core\twists\JumpTwist.class
+fr\craftpick\twist\core\TwistRegistry.class
+fr\craftpick\twist\core\twists\LowGravityTwist.class
+fr\craftpick\twist\core\TwistContext.class
+fr\craftpick\twist\core\TwistType.class
+fr\craftpick\twist\core\TwistManager.class
+fr\craftpick\twist\bedwars\BedWarsHook$GameStateListener.class
+fr\craftpick\twist\core\twists\NoRegenTwist$1.class
+fr\craftpick\twist\core\twists\DoubleDamageTwist.class
+fr\craftpick\twist\core\twists\NoRegenTwist.class

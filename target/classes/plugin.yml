@@ -1,0 +1,12 @@
+name: CraftpickTwist
+main: fr.craftpick.twist.CraftpickTwistPlugin
+version: 1.0.0
+author: louisoff84
+softdepend: [BedWars1058]
+commands:
+  twist:
+    description: Manage twists
+    usage: /twist <start|stop|status|reroll|list>
+permissions:
+  twist.admin:
+    default: op
